@@ -1,0 +1,19 @@
+.card-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.ver-mas {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #000000;
+    border-radius: 5px;
+}
+
+.añadir {
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 5px;
+}

@@ -1,0 +1,38 @@
+li {
+    display: grid;
+    grid-template-columns: auto 1fr 100px auto auto auto;
+    list-style: none;
+    align-items: center;
+    gap: 10px;
+    max-width: 500px;
+
+}
+
+.item-img {
+    width: 20px;
+    height: 20px;
+}
+
+.boton-menos {
+    border: 1px solid red;
+    color: red;
+    background-color: transparent;
+    border-radius: 5px;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-mas {
+    border: 1px solid blue;
+    color: blue;
+    background-color: transparent;
+    border-radius: 5px;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
